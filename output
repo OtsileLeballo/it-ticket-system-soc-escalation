@@ -1,0 +1,149 @@
+🚀 IT TICKET SYSTEM + SOC ESCALATION
+==================================================
+This system manages IT support tickets and automatically
+escalates security-related incidents to SOC.
+
+📝 CREATING TICKETS...
+----------------------------------------
+
+✅ Ticket created: INC-0001
+   Issue: My computer is running slow
+   Reporter: jsmith@company.com
+   ℹ️ No security keywords detected - ticket remains in IT support
+
+✅ Ticket created: INC-0002
+   Issue: I received a strange email asking me to reset my password
+   Reporter: bwilliams@company.com
+   🚨 ESCALATED to SOC: password reset
+
+✅ Ticket created: INC-0003
+   Issue: I can't connect to the VPN
+   Reporter: cwilson@company.com
+   ℹ️ No security keywords detected - ticket remains in IT support
+
+✅ Ticket created: INC-0004
+   Issue: My account keeps getting locked out - I think someone is trying to hack me
+   Reporter: athompson@company.com
+   🚨 ESCALATED to SOC: hacked
+
+✅ Ticket created: INC-0005
+   Issue: Printer in room 302 is not working
+   Reporter: davis@company.com
+   ℹ️ No security keywords detected - ticket remains in IT support
+
+✅ Ticket created: INC-0006
+   Issue: Received a suspicious attachment from an unknown sender
+   Reporter: mrobinson@company.com
+   🚨 ESCALATED to SOC: suspicious
+
+==================================================
+📋 TICKET SUMMARY
+==================================================
+
+📊 Statistics:
+   Total tickets: 6
+   Open: 6
+   Escalated to SOC: 3
+   Resolved: 0
+
+📝 Ticket List:
+   🟢 INC-0001: My computer is running slow (Open)
+   🔴 INC-0002: I received a strange email asking me to reset my password (Escalated to SOC)
+   🟢 INC-0003: I can't connect to the VPN (Open)
+   🔴 INC-0004: My account keeps getting locked out - I think someone is trying to hack me (Escalated to SOC)
+   🟢 INC-0005: Printer in room 302 is not working (Open)
+   🔴 INC-0006: Received a suspicious attachment from an unknown sender (Escalated to SOC)
+
+==================================================
+🚨 SOC ESCALATIONS
+==================================================
+
+   3 ticket(s) escalated to SOC:
+
+   📌 INC-0002: I received a strange email asking me to reset my password
+      Reporter: bwilliams@company.com
+      Reason: Security keyword detected: 'password reset'
+      Action: 🚨 Investigate immediately
+
+   📌 INC-0004: My account keeps getting locked out - I think someone is trying to hack me
+      Reporter: athompson@company.com
+      Reason: Security keyword detected: 'hacked'
+      Action: 🚨 Investigate immediately
+
+   📌 INC-0006: Received a suspicious attachment from an unknown sender
+      Reporter: mrobinson@company.com
+      Reason: Security keyword detected: 'suspicious'
+      Action: 🚨 Investigate immediately
+
+🔧 RESOLVING TICKETS...
+----------------------------------------
+
+✅ INC-0001 resolved
+
+✅ INC-0003 resolved
+
+==================================================
+🚨 SOC ESCALATIONS
+==================================================
+
+   3 ticket(s) escalated to SOC:
+
+   📌 INC-0002: I received a strange email asking me to reset my password
+      Reporter: bwilliams@company.com
+      Reason: Security keyword detected: 'password reset'
+      Action: 🚨 Investigate immediately
+
+   📌 INC-0004: My account keeps getting locked out - I think someone is trying to hack me
+      Reporter: athompson@company.com
+      Reason: Security keyword detected: 'hacked'
+      Action: 🚨 Investigate immediately
+
+   📌 INC-0006: Received a suspicious attachment from an unknown sender
+      Reporter: mrobinson@company.com
+      Reason: Security keyword detected: 'suspicious'
+      Action: 🚨 Investigate immediately
+
+============================================================
+        📋 IT SUPPORT + SOC INCIDENT REPORT
+============================================================
+Generated: 2026-07-05 15:30
+
+📊 OVERVIEW
+----------------------------------------
+   Total tickets: 6
+   🟢 Resolved: 2
+   🟡 Open: 4
+   🔴 Escalated to SOC: 3
+
+🚨 ESCALATED TICKETS
+----------------------------------------
+
+   INC-0002: I received a strange email asking me to reset my password
+      Reporter: bwilliams@company.com
+      Category: Phishing
+      Reason: Security keyword detected: 'password reset'
+      ⚠️ Action: SOC investigation required
+
+   INC-0004: My account keeps getting locked out - I think someone is trying to hack me
+      Reporter: athompson@company.com
+      Category: Access
+      Reason: Security keyword detected: 'hacked'
+      ⚠️ Action: SOC investigation required
+
+   INC-0006: Received a suspicious attachment from an unknown sender
+      Reporter: mrobinson@company.com
+      Category: Security
+      Reason: Security keyword detected: 'suspicious'
+      ⚠️ Action: SOC investigation required
+
+📌 RECOMMENDATIONS
+----------------------------------------
+   1. 🔴 Priority 1: Investigate all SOC escalated tickets
+   2. 🔐 Reset passwords for affected users where applicable
+   3. 📍 Review and update security policies if needed
+   4. 📝 Document findings and update knowledge base
+   5. 📊 Report critical incidents to management
+
+============================================================
+End of Report
+============================================================
